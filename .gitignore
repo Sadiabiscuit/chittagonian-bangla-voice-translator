@@ -1,0 +1,22 @@
+# Data, trained models and features
+/dialect/
+*.wav
+*.mp3
+*.flac
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.zip
+
+# Python
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+
+# Secrets
+.env
+kaggle.json
