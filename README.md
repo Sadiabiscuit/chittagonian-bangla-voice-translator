@@ -4,7 +4,7 @@ Speech-to-speech translation between **Chittagonian**, **standard Bangla** and *
 
 ![The top of the translator app, with a language choice and a microphone button](assets/app_banner.png)
 
-**Start here:** [Chittagonian_Voice_Translator_Complete.ipynb](Chittagonian_Voice_Translator_Complete.ipynb) holds the whole project in one notebook, with code, saved results and explanations. It is a large file, so if GitHub does not preview it, open the parts in [`notebooks/`](notebooks) instead.
+**Start here:** [Chittagonian_Voice_Translator_Complete.ipynb](Chittagonian_Voice_Translator_Complete.ipynb) covers the whole project in one notebook, with the main code, saved results and explanations. The [`notebooks/`](notebooks) folder has a longer version of each part, with every step. If GitHub does not preview a notebook, download it or open it in Google Colab.
 
 ## How it works
 
@@ -45,8 +45,8 @@ All scores are on held-out test data.
 
 | Path | Content |
 |---|---|
-| [`Chittagonian_Voice_Translator_Complete.ipynb`](Chittagonian_Voice_Translator_Complete.ipynb) | The complete project in one notebook |
-| [`notebooks/`](notebooks) | The same project, one notebook per part |
+| [`Chittagonian_Voice_Translator_Complete.ipynb`](Chittagonian_Voice_Translator_Complete.ipynb) | The whole project in one notebook, short version |
+| [`notebooks/`](notebooks) | The full version, one notebook per part |
 | [`app/translator_app_colab.ipynb`](app/translator_app_colab.ipynb) | The web app, run from Google Colab |
 | [`requirements.txt`](requirements.txt) | Python packages |
 
